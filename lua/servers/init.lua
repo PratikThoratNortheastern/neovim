@@ -3,7 +3,8 @@
 -- ================================================================================================
 local capabilities = require("cmp_nvim_lsp").default_capabilities()
 local on_attach = require("utils.lsp").on_attach
-
+vim.env.PATH = vim.fn.stdpath("data") .. "/mason/bin:" .. vim.env.PATH
+require("servers.efm-langserver")(on_attach, capabilities)
 require("servers.lua_ls")(on_attach, capabilities)
 require("servers.pyright")(on_attach, capabilities)
 require("servers.gopls")(on_attach, capabilities)
