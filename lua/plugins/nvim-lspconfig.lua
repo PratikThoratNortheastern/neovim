@@ -6,7 +6,9 @@ return {
 		{ "hrsh7th/cmp-nvim-lsp" },
 	},
 	config = function()
-		require("utils.diagnostics").setup()
+		vim.lsp.handlers["$/progress"] = function() end
+
+    require("utils.diagnostics").setup()
 		require("servers")
 	end,
 }

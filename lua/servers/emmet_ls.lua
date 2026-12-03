@@ -3,7 +3,8 @@ return function(on_attach, capabilities)
 		on_attach = on_attach,
 		capabilities = capabilities,
 		filetypes = {
-			"typescript",
+			"html",
+      "typescript",
 			"javascript",
 			"javascriptreact",
 			"typescriptreact",

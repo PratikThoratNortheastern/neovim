@@ -84,7 +84,7 @@ local function run_java_dsa()
   )
 
   vim.fn.system(cmd)
-  vim.cmd("vsplit " .. vim.fn.fnameescape(output_file))
+  vim.cmd("hsplit " .. vim.fn.fnameescape(output_file))
   -- vim.cmd("write")
   --
   -- local file = vim.fn.expand("%:p")

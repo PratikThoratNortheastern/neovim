@@ -63,6 +63,10 @@ return function(on_attach, capabilities)
 
     on_attach = on_attach,
     capabilities = capabilities,
+
+    handlers = {
+      ["$/progess"] = function () end,
+    },
   })
 
   vim.lsp.enable("jdtls")

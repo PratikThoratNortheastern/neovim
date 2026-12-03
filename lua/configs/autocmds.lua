@@ -49,19 +49,19 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 --	group = lsp_on_attach_group,
 --	callback = on_attach,
 --})
---
----- custom options for text/markdown files
---local markdown_options = vim.api.nvim_create_augroup("MardownOptions", {})
---vim.api.nvim_create_autocmd("FileType", {
---	group = markdown_options,
---	pattern = { "markdown", "text", "gitcommit" },
---	callback = function()
---		vim.opt_local.wrap = true
---		vim.opt_local.linebreak = true
---		vim.opt_local.relativenumber = false
---		vim.opt_local.number = false
---		vim.opt_local.cursorline = false
---		vim.opt_local.colorcolumn = ""
---		vim.opt_local.signcolumn = "no"
---	end,
---})
+
+-- custom options for text/markdown files
+-- local markdown_options = vim.api.nvim_create_augroup("MardownOptions", {})
+-- vim.api.nvim_create_autocmd("FileType", {
+-- 	group = markdown_options,
+-- 	pattern = { "markdown", "text", "gitcommit" },
+-- 	callback = function()
+-- 		vim.opt_local.wrap = true
+-- 		vim.opt_local.linebreak = true
+-- 		vim.opt_local.relativenumber = false
+-- 		vim.opt_local.number = false
+-- 		vim.opt_local.cursorline = false
+-- 		vim.opt_local.colorcolumn = ""
+-- 		vim.opt_local.signcolumn = "no"
+-- 	end,
+-- })
