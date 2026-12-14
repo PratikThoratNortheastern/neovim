@@ -4,4 +4,6 @@ return function(on_attach, capabilities)
 		capabilities = capabilities,
 		filetypes = { "go" },
 	})
+
+  vim.lsp.enable("gopls")
 end

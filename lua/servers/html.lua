@@ -1,0 +1,8 @@
+return function(on_attach, capabilities)
+    vim.lsp.config("html", {
+        on_attach = on_attach,
+        capabilities = capabilities,
+    })
+
+    vim.lsp.enable("html")
+end
